@@ -1,0 +1,13 @@
+{
+  "revision": "mixed_layout_v1",
+  "run": "runs/mixed_yolov8n",
+  "imgsz": 640,
+  "files_sha256": {
+    "dataset/manifest.json": "daf5a3e9c9cc12dfa4ed62cb3da87522cb488ff4f5f3959aacb9934a853b4375",
+    "runs/mixed_yolov8n/weights/best.pt": "7565da4416cc959956add1e6f757a4124219e769d020b06c0b962ebcad067caa",
+    "metrics.json": "c361e70e0cc9f8fc1704d84680a24c249ccb22cb1d4dd5caef69930f51a5b097",
+    "layout_metrics.json": "bb443f30c9581ea029994095568888a8546be2a347a742f2e2150aea4964dad5",
+    "test_predictions.json": "78f450ce886e7ac226eb6592ae2638ae14f61695ffe39011337f94822e09a93e"
+  },
+  "report": "output/pdf/Milestone2_Report.pdf"
+}

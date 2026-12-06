@@ -1,0 +1,35 @@
+Collecting transformers==4.57.6
+  Downloading transformers-4.57.6-py3-none-any.whl.metadata (43 kB)
+Requirement already satisfied: filelock in c:\users\liche\desktop\course\ie 7615\discriminativeproject\milestone2\.venv\lib\site-packages (from transformers==4.57.6) (3.32.3)
+Collecting huggingface-hub<1.0,>=0.34.0 (from transformers==4.57.6)
+  Downloading huggingface_hub-0.36.2-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: numpy>=1.17 in c:\users\liche\desktop\course\ie 7615\discriminativeproject\milestone2\.venv\lib\site-packages (from transformers==4.57.6) (2.5.2)
+Requirement already satisfied: packaging>=20.0 in c:\users\liche\desktop\course\ie 7615\discriminativeproject\milestone2\.venv\lib\site-packages (from transformers==4.57.6) (26.3)
+Requirement already satisfied: pyyaml>=5.1 in c:\users\liche\desktop\course\ie 7615\discriminativeproject\milestone2\.venv\lib\site-packages (from transformers==4.57.6) (6.0.3)
+Collecting regex!=2019.12.17 (from transformers==4.57.6)
+  Downloading regex-2026.9.29-cp312-cp312-win_amd64.whl.metadata (41 kB)
+Requirement already satisfied: requests in c:\users\liche\desktop\course\ie 7615\discriminativeproject\milestone2\.venv\lib\site-packages (from transformers==4.57.6) (2.34.2)
+Collecting tokenizers<=0.23.0,>=0.22.0 (from transformers==4.57.6)
+  Downloading tokenizers-0.22.2-cp39-abi3-win_amd64.whl.metadata (7.4 kB)
+Collecting safetensors>=0.4.3 (from transformers==4.57.6)
+  Downloading safetensors-0.8.0-cp310-abi3-win_amd64.whl.metadata (4.2 kB)
+Collecting tqdm>=4.27 (from transformers==4.57.6)
+  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+Requirement already satisfied: fsspec>=2023.5.0 in c:\users\liche\desktop\course\ie 7615\discriminativeproject\milestone2\.venv\lib\site-packages (from huggingface-hub<1.0,>=0.34.0->transformers==4.57.6) (2026.7.0)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in c:\users\liche\desktop\course\ie 7615\discriminativeproject\milestone2\.venv\lib\site-packages (from huggingface-hub<1.0,>=0.34.0->transformers==4.57.6) (4.16.0)
+Requirement already satisfied: colorama in c:\users\liche\desktop\course\ie 7615\discriminativeproject\milestone2\.venv\lib\site-packages (from tqdm>=4.27->transformers==4.57.6) (0.4.6)
+Requirement already satisfied: charset_normalizer<4,>=2 in c:\users\liche\desktop\course\ie 7615\discriminativeproject\milestone2\.venv\lib\site-packages (from requests->transformers==4.57.6) (3.5.2)
+Requirement already satisfied: idna<4,>=2.5 in c:\users\liche\desktop\course\ie 7615\discriminativeproject\milestone2\.venv\lib\site-packages (from requests->transformers==4.57.6) (3.20)
+Requirement already satisfied: urllib3<3,>=1.26 in c:\users\liche\desktop\course\ie 7615\discriminativeproject\milestone2\.venv\lib\site-packages (from requests->transformers==4.57.6) (2.8.0)
+Requirement already satisfied: certifi>=2023.5.7 in c:\users\liche\desktop\course\ie 7615\discriminativeproject\milestone2\.venv\lib\site-packages (from requests->transformers==4.57.6) (2026.10.23)
+Downloading transformers-4.57.6-py3-none-any.whl (12.0 MB)
+   ---------------------------------------- 12.0/12.0 MB 34.1 MB/s eta 0:00:00
+Downloading huggingface_hub-0.36.2-py3-none-any.whl (566 kB)
+   ---------------------------------------- 566.4/566.4 kB ? eta 0:00:00
+Downloading regex-2026.9.29-cp312-cp312-win_amd64.whl (280 kB)
+Downloading safetensors-0.8.0-cp310-abi3-win_amd64.whl (355 kB)
+Downloading tokenizers-0.22.2-cp39-abi3-win_amd64.whl (2.7 MB)
+   ---------------------------------------- 2.7/2.7 MB 31.9 MB/s eta 0:00:00
+Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Installing collected packages: tqdm, safetensors, regex, huggingface-hub, tokenizers, transformers
+Successfully installed huggingface-hub-0.36.2 regex-2026.9.29 safetensors-0.8.0 tokenizers-0.22.2 tqdm-4.70.1 transformers-4.57.6

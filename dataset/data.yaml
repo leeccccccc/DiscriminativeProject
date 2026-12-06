@@ -1,0 +1,25 @@
+path: C:\Users\liche\Desktop\course\IE 7615\DiscriminativeProject\milestone2_2\dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: OBJ000 Globe
+  1: OBJ001 Water Bottle
+  2: OBJ002 tissue
+  3: OBJ004 Stop Sign
+  4: OBJ006 dog
+  5: OBJ007 Car
+  6: OBJ011 coffee mug
+  7: OBJ070 Giraffe figurine
+  8: OBJ108 Usagi Toy
+  9: OBJ111 Dragon
+  10: OBJ123 Cat plush
+  11: OBJ125 Shoe
+  12: OBJ201 Glasses
+  13: OBJ222 Cinnamoroll Lamp
+  14: OBJ523 banana
+  15: OBJ529 garlic jar
+  16: OBJ608 toothpaste
+  17: OBJ666 Turkish teapot
+  18: OBJ777 Porto Wine
+  19: OBJ916 Siberian Cat

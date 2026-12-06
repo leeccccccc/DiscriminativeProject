@@ -1,0 +1,9 @@
+# Virtual env / caches
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Very large archived zip (~95 MB)
+archive/grid2x2/Milestone2_Submission.zip

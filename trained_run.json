@@ -1,0 +1,6 @@
+{
+  "run": "runs/mixed_yolov8n",
+  "revision": "mixed_layout_v1",
+  "manifest_sha256": "daf5a3e9c9cc12dfa4ed62cb3da87522cb488ff4f5f3959aacb9934a853b4375",
+  "imgsz": 640
+}

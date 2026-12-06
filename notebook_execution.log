@@ -1,0 +1,22 @@
+C:\Users\liche\Desktop\course\IE 7615\DiscriminativeProject\milestone2\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Could not set permissions on C:\Users\liche\.ipython\profile_default\security
+[IPKernelApp] WARNING | Could not set permissions on C:\Users\liche\.ipython\profile_default\pid
+[IPKernelApp] WARNING | Could not set permissions on C:\Users\liche\.ipython\profile_default\security
+[IPKernelApp] WARNING | Could not set permissions on C:\Users\liche\.ipython\profile_default\pid
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Cell 0: markdown
+Cell 1: code
+Cell 2: markdown
+Cell 3: code
+Cell 4: code
+Cell 5: markdown
+Cell 6: code
+Cell 7: code
+Cell 8: markdown
+Cell 9: code
+Cell 10: markdown
+Cell 11: code
+Cell 12: code
+Cell 13: markdown
+Notebook execution complete

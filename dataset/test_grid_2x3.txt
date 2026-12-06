@@ -1,0 +1,15 @@
+./images/test/test_0015.jpg
+./images/test/test_0020.jpg
+./images/test/test_0021.jpg
+./images/test/test_0027.jpg
+./images/test/test_0031.jpg
+./images/test/test_0034.jpg
+./images/test/test_0054.jpg
+./images/test/test_0055.jpg
+./images/test/test_0057.jpg
+./images/test/test_0065.jpg
+./images/test/test_0070.jpg
+./images/test/test_0076.jpg
+./images/test/test_0083.jpg
+./images/test/test_0087.jpg
+./images/test/test_0095.jpg

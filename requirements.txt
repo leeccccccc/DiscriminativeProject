@@ -1,0 +1,14 @@
+ultralytics==8.4.191
+torch==2.11.0
+torchvision==0.26.0
+Pillow
+PyYAML
+pandas
+matplotlib
+opencv-python
+nbformat
+nbclient
+ipykernel
+reportlab
+# Only needed to regenerate automatic source annotations:
+transformers==4.57.6

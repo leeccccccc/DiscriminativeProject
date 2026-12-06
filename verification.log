@@ -1,0 +1,73 @@
+{
+  "train": {
+    "composites": 400,
+    "boxes": 2399,
+    "boxes_per_class_range": [
+      119,
+      120
+    ],
+    "layouts": {
+      "grid_2x3": 60,
+      "random": 200,
+      "grid_2x2": 80,
+      "grid_3x3": 60
+    },
+    "source_pool_size": 1400,
+    "unique_sources_used": 1400
+  },
+  "val": {
+    "composites": 100,
+    "boxes": 592,
+    "boxes_per_class_range": [
+      29,
+      30
+    ],
+    "layouts": {
+      "grid_3x3": 15,
+      "random": 50,
+      "grid_2x3": 15,
+      "grid_2x2": 20
+    },
+    "source_pool_size": 306,
+    "unique_sources_used": 306
+  },
+  "test": {
+    "composites": 100,
+    "boxes": 596,
+    "boxes_per_class_range": [
+      29,
+      30
+    ],
+    "layouts": {
+      "grid_2x2": 20,
+      "grid_3x3": 15,
+      "random": 50,
+      "grid_2x3": 15
+    },
+    "source_pool_size": 310,
+    "unique_sources_used": 310
+  },
+  "source_hash_overlap": 0,
+  "patch_overlap": 0,
+  "box_transform_verified": true,
+  "OBJ002_group_overlap": 0,
+  "OBJ002_source_groups": {
+    "train": [
+      "00",
+      "03",
+      "04",
+      "05",
+      "07",
+      "08"
+    ],
+    "val": [
+      "01",
+      "02"
+    ],
+    "test": [
+      "06",
+      "09"
+    ]
+  },
+  "layout_subsets_verified": true
+}

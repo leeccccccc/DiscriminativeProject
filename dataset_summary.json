@@ -1,0 +1,354 @@
+{
+  "seed": 7615,
+  "revision": "mixed_layout_v1",
+  "image_size": 640,
+  "OBJ002_source_groups": {
+    "train": [
+      "00",
+      "03",
+      "04",
+      "05",
+      "07",
+      "08"
+    ],
+    "val": [
+      "01",
+      "02"
+    ],
+    "test": [
+      "06",
+      "09"
+    ]
+  },
+  "original_images": 2022,
+  "unique_images": 2018,
+  "duplicate_files_removed": [
+    {
+      "removed": "images\\images_OBJ007\\car_043.jpg",
+      "kept": "images/images_OBJ007/car_013.jpg"
+    },
+    {
+      "removed": "images\\images_OBJ007\\car_067.jpg",
+      "kept": "images/images_OBJ007/car_014.jpg"
+    },
+    {
+      "removed": "images\\images_OBJ007\\car_089.jpg",
+      "kept": "images/images_OBJ007/car_039.jpg"
+    },
+    {
+      "removed": "images\\images_OBJ125\\OBJ125_100.jpg",
+      "kept": "images/images_OBJ125/OBJ125_007.jpg"
+    }
+  ],
+  "classes": [
+    {
+      "class_index": 0,
+      "object_id": "OBJ000",
+      "name": "Globe",
+      "original": 100,
+      "unique": 100,
+      "train": 70,
+      "val": 15,
+      "test": 15
+    },
+    {
+      "class_index": 1,
+      "object_id": "OBJ001",
+      "name": "Water Bottle",
+      "original": 100,
+      "unique": 100,
+      "train": 70,
+      "val": 15,
+      "test": 15
+    },
+    {
+      "class_index": 2,
+      "object_id": "OBJ002",
+      "name": "tissue",
+      "original": 100,
+      "unique": 100,
+      "train": 60,
+      "val": 20,
+      "test": 20
+    },
+    {
+      "class_index": 3,
+      "object_id": "OBJ004",
+      "name": "Stop Sign",
+      "original": 100,
+      "unique": 100,
+      "train": 70,
+      "val": 15,
+      "test": 13
+    },
+    {
+      "class_index": 4,
+      "object_id": "OBJ006",
+      "name": "dog",
+      "original": 100,
+      "unique": 100,
+      "train": 70,
+      "val": 15,
+      "test": 15
+    },
+    {
+      "class_index": 5,
+      "object_id": "OBJ007",
+      "name": "Car",
+      "original": 100,
+      "unique": 97,
+      "train": 67,
+      "val": 14,
+      "test": 16
+    },
+    {
+      "class_index": 6,
+      "object_id": "OBJ011",
+      "name": "coffee mug",
+      "original": 100,
+      "unique": 100,
+      "train": 70,
+      "val": 15,
+      "test": 15
+    },
+    {
+      "class_index": 7,
+      "object_id": "OBJ070",
+      "name": "Giraffe figurine",
+      "original": 100,
+      "unique": 100,
+      "train": 70,
+      "val": 15,
+      "test": 15
+    },
+    {
+      "class_index": 8,
+      "object_id": "OBJ108",
+      "name": "Usagi Toy",
+      "original": 100,
+      "unique": 100,
+      "train": 70,
+      "val": 15,
+      "test": 15
+    },
+    {
+      "class_index": 9,
+      "object_id": "OBJ111",
+      "name": "Dragon",
+      "original": 100,
+      "unique": 100,
+      "train": 70,
+      "val": 15,
+      "test": 15
+    },
+    {
+      "class_index": 10,
+      "object_id": "OBJ123",
+      "name": "Cat plush",
+      "original": 100,
+      "unique": 100,
+      "train": 70,
+      "val": 15,
+      "test": 15
+    },
+    {
+      "class_index": 11,
+      "object_id": "OBJ125",
+      "name": "Shoe",
+      "original": 100,
+      "unique": 99,
+      "train": 69,
+      "val": 14,
+      "test": 16
+    },
+    {
+      "class_index": 12,
+      "object_id": "OBJ201",
+      "name": "Glasses",
+      "original": 100,
+      "unique": 100,
+      "train": 70,
+      "val": 15,
+      "test": 15
+    },
+    {
+      "class_index": 13,
+      "object_id": "OBJ222",
+      "name": "Cinnamoroll Lamp",
+      "original": 100,
+      "unique": 100,
+      "train": 70,
+      "val": 15,
+      "test": 15
+    },
+    {
+      "class_index": 14,
+      "object_id": "OBJ523",
+      "name": "banana",
+      "original": 100,
+      "unique": 100,
+      "train": 70,
+      "val": 15,
+      "test": 15
+    },
+    {
+      "class_index": 15,
+      "object_id": "OBJ529",
+      "name": "garlic jar",
+      "original": 114,
+      "unique": 114,
+      "train": 79,
+      "val": 17,
+      "test": 18
+    },
+    {
+      "class_index": 16,
+      "object_id": "OBJ608",
+      "name": "toothpaste",
+      "original": 108,
+      "unique": 108,
+      "train": 75,
+      "val": 16,
+      "test": 17
+    },
+    {
+      "class_index": 17,
+      "object_id": "OBJ666",
+      "name": "Turkish teapot",
+      "original": 100,
+      "unique": 100,
+      "train": 70,
+      "val": 15,
+      "test": 15
+    },
+    {
+      "class_index": 18,
+      "object_id": "OBJ777",
+      "name": "Porto Wine",
+      "original": 100,
+      "unique": 100,
+      "train": 70,
+      "val": 15,
+      "test": 15
+    },
+    {
+      "class_index": 19,
+      "object_id": "OBJ916",
+      "name": "Siberian Cat",
+      "original": 100,
+      "unique": 100,
+      "train": 70,
+      "val": 15,
+      "test": 15
+    }
+  ],
+  "composites": {
+    "train": 400,
+    "val": 100,
+    "test": 100
+  },
+  "objects_per_composite": [
+    3,
+    9
+  ],
+  "layout_counts": {
+    "train": {
+      "grid_2x3": 60,
+      "random": 200,
+      "grid_2x2": 80,
+      "grid_3x3": 60
+    },
+    "val": {
+      "grid_3x3": 15,
+      "random": 50,
+      "grid_2x3": 15,
+      "grid_2x2": 20
+    },
+    "test": {
+      "grid_2x2": 20,
+      "grid_3x3": 15,
+      "random": 50,
+      "grid_2x3": 15
+    }
+  },
+  "object_counts": {
+    "train": 2399,
+    "val": 592,
+    "test": 596
+  },
+  "class_counts": {
+    "train": {
+      "0": 120,
+      "16": 120,
+      "1": 120,
+      "15": 120,
+      "12": 120,
+      "10": 120,
+      "4": 120,
+      "7": 120,
+      "5": 120,
+      "2": 120,
+      "14": 120,
+      "19": 120,
+      "13": 120,
+      "11": 120,
+      "18": 120,
+      "6": 120,
+      "3": 119,
+      "8": 120,
+      "9": 120,
+      "17": 120
+    },
+    "val": {
+      "6": 29,
+      "13": 30,
+      "9": 29,
+      "7": 30,
+      "14": 30,
+      "1": 30,
+      "2": 29,
+      "5": 29,
+      "11": 30,
+      "18": 30,
+      "17": 29,
+      "16": 30,
+      "8": 30,
+      "12": 29,
+      "4": 30,
+      "10": 30,
+      "0": 30,
+      "3": 30,
+      "15": 29,
+      "19": 29
+    },
+    "test": {
+      "17": 30,
+      "0": 30,
+      "8": 30,
+      "4": 30,
+      "5": 29,
+      "15": 29,
+      "1": 30,
+      "11": 30,
+      "13": 30,
+      "12": 30,
+      "2": 30,
+      "6": 30,
+      "14": 29,
+      "7": 30,
+      "18": 29,
+      "19": 30,
+      "3": 30,
+      "10": 30,
+      "16": 30,
+      "9": 30
+    }
+  },
+  "annotation_policy": "Grounding DINO object-box proposals with visual review and corrections; not exhaustive human ground truth.",
+  "annotation_overrides": 23,
+  "excluded_sources": {
+    "images/images_OBJ004/23_100.jpg": "Source shows a different sign rather than a stop sign; excluded before training",
+    "images/images_OBJ004/23_21.jpg": "Source shows a different sign rather than a stop sign; excluded before training"
+  },
+  "split_hash_overlap": 0
+}

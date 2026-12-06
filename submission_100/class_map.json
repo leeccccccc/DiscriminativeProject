@@ -1,0 +1,102 @@
+[
+  {
+    "class_index": 0,
+    "object_id": "OBJ000",
+    "name": "Globe"
+  },
+  {
+    "class_index": 1,
+    "object_id": "OBJ001",
+    "name": "Water Bottle"
+  },
+  {
+    "class_index": 2,
+    "object_id": "OBJ002",
+    "name": "tissue"
+  },
+  {
+    "class_index": 3,
+    "object_id": "OBJ004",
+    "name": "Stop Sign"
+  },
+  {
+    "class_index": 4,
+    "object_id": "OBJ006",
+    "name": "dog"
+  },
+  {
+    "class_index": 5,
+    "object_id": "OBJ007",
+    "name": "Car"
+  },
+  {
+    "class_index": 6,
+    "object_id": "OBJ011",
+    "name": "coffee mug"
+  },
+  {
+    "class_index": 7,
+    "object_id": "OBJ070",
+    "name": "Giraffe figurine"
+  },
+  {
+    "class_index": 8,
+    "object_id": "OBJ108",
+    "name": "Usagi Toy"
+  },
+  {
+    "class_index": 9,
+    "object_id": "OBJ111",
+    "name": "Dragon"
+  },
+  {
+    "class_index": 10,
+    "object_id": "OBJ123",
+    "name": "Cat plush"
+  },
+  {
+    "class_index": 11,
+    "object_id": "OBJ125",
+    "name": "Shoe"
+  },
+  {
+    "class_index": 12,
+    "object_id": "OBJ201",
+    "name": "Glasses"
+  },
+  {
+    "class_index": 13,
+    "object_id": "OBJ222",
+    "name": "Cinnamoroll Lamp"
+  },
+  {
+    "class_index": 14,
+    "object_id": "OBJ523",
+    "name": "banana"
+  },
+  {
+    "class_index": 15,
+    "object_id": "OBJ529",
+    "name": "garlic jar"
+  },
+  {
+    "class_index": 16,
+    "object_id": "OBJ608",
+    "name": "toothpaste"
+  },
+  {
+    "class_index": 17,
+    "object_id": "OBJ666",
+    "name": "Turkish teapot"
+  },
+  {
+    "class_index": 18,
+    "object_id": "OBJ777",
+    "name": "Porto Wine"
+  },
+  {
+    "class_index": 19,
+    "object_id": "OBJ916",
+    "name": "Siberian Cat"
+  }
+]

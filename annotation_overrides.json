@@ -1,0 +1,220 @@
+{
+  "images/images_OBJ002/img_0051_src05_v00.jpg": {
+    "xyxy": [
+      1,
+      0,
+      224,
+      133
+    ],
+    "reason": "Include connected tissue sheet with roll",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ002/img_0052_src05_v01.jpg": {
+    "xyxy": [
+      0,
+      0,
+      224,
+      158
+    ],
+    "reason": "Include connected tissue sheet with roll",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ002/img_0057_src05_v06.jpg": {
+    "xyxy": [
+      0,
+      17,
+      111,
+      190
+    ],
+    "reason": "Include connected tissue sheet with roll",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ011/OBJ011_052.jpg": {
+    "xyxy": [
+      50,
+      74,
+      204,
+      194
+    ],
+    "reason": "Teacher selected background instead of mug",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ011/OBJ011_053.jpg": {
+    "xyxy": [
+      65,
+      90,
+      203,
+      224
+    ],
+    "reason": "Teacher selected background instead of mug",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ916/OBJ916_073.jpg": {
+    "xyxy": [
+      25,
+      24,
+      224,
+      224
+    ],
+    "reason": "Include visible cat body, not just head",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ222/OBJ222_071.jpg": {
+    "xyxy": [
+      82,
+      68,
+      224,
+      193
+    ],
+    "reason": "Teacher selected blue background object instead of Cinnamoroll lamp",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ000/OBJ000_031.jpg": {
+    "xyxy": [
+      77,
+      68,
+      183,
+      199
+    ],
+    "reason": "Include globe stand",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ000/OBJ000_053.jpg": {
+    "xyxy": [
+      0,
+      79,
+      200,
+      224
+    ],
+    "reason": "Include visible globe stand at left",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ000/OBJ000_071.jpg": {
+    "xyxy": [
+      24,
+      0,
+      151,
+      148
+    ],
+    "reason": "Include globe stand",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ666/OBJ666_013.jpg": {
+    "xyxy": [
+      52,
+      0,
+      176,
+      204
+    ],
+    "reason": "Include teapot handle",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ002/img_0061_src06_v00.jpg": {
+    "xyxy": [
+      40,
+      0,
+      224,
+      224
+    ],
+    "reason": "Consistent tissue instance: roll plus connected sheet",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ002/img_0062_src06_v01.jpg": {
+    "xyxy": [
+      36,
+      0,
+      224,
+      224
+    ],
+    "reason": "Consistent tissue instance: roll plus connected sheet",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ002/img_0063_src06_v02.jpg": {
+    "xyxy": [
+      36,
+      0,
+      224,
+      224
+    ],
+    "reason": "Consistent tissue instance: roll plus connected sheet",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ002/img_0064_src06_v03.jpg": {
+    "xyxy": [
+      44,
+      12,
+      155,
+      184
+    ],
+    "reason": "Consistent tissue instance: roll plus connected sheet",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ002/img_0065_src06_v04.jpg": {
+    "xyxy": [
+      42,
+      0,
+      224,
+      224
+    ],
+    "reason": "Consistent tissue instance: roll plus connected sheet",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ002/img_0066_src06_v05.jpg": {
+    "xyxy": [
+      0,
+      0,
+      224,
+      224
+    ],
+    "reason": "Consistent tissue instance: roll plus connected sheet",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ002/img_0067_src06_v06.jpg": {
+    "xyxy": [
+      0,
+      51,
+      190,
+      185
+    ],
+    "reason": "Consistent tissue instance: roll plus connected sheet",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ002/img_0068_src06_v07.jpg": {
+    "xyxy": [
+      0,
+      0,
+      224,
+      224
+    ],
+    "reason": "Consistent tissue instance: roll plus connected sheet",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ002/img_0069_src06_v08.jpg": {
+    "xyxy": [
+      45,
+      0,
+      224,
+      219
+    ],
+    "reason": "Consistent tissue instance: roll plus connected sheet",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ002/img_0070_src06_v09.jpg": {
+    "xyxy": [
+      0,
+      0,
+      224,
+      224
+    ],
+    "reason": "Consistent tissue instance: roll plus connected sheet",
+    "review": "visual correction before training"
+  },
+  "images/images_OBJ004/23_100.jpg": {
+    "exclude": true,
+    "reason": "Source shows a different sign rather than a stop sign; excluded before training"
+  },
+  "images/images_OBJ004/23_21.jpg": {
+    "exclude": true,
+    "reason": "Source shows a different sign rather than a stop sign; excluded before training"
+  }
+}

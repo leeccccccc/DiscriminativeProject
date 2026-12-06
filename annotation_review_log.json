@@ -1,0 +1,9 @@
+{
+  "reviewer": "Codex visual inspection",
+  "timing": "before training and test inference",
+  "reviewed_test_sources": 312,
+  "flagged_sources_reviewed": 54,
+  "additional_review": "All 100 OBJ004 source proposals inspected",
+  "overrides": 23,
+  "limitation": "Visual screening and selected corrections, not exhaustive manual pixel-precise labeling"
+}
